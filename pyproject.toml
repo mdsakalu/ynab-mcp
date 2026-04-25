@@ -44,12 +44,12 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [tool.pytest.ini_options]
-addopts = "-v --cov=ynab_mcp --cov-report=term-missing"
+addopts = "-v --cov=ynab_mcp_server --cov-report=term-missing"
 testpaths = ["tests"]
 asyncio_mode = "auto"
 
 [tool.coverage.run]
-source = ["ynab_mcp"]
+source = ["ynab_mcp_server"]
 omit = ["tests/*"]
 
 [tool.coverage.report]
